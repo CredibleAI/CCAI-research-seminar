@@ -45,10 +45,14 @@ Join us at https://meet.drwhy.ai.
 * 9.11 - [Utility Engineering: Analyzing and Controlling Emergent Value Systems in AIs](2026/2026_11_09_utility_engineering.pdf) - Paweł Struski
 * 16.11 - [Bias amplification](2026/2026_11_16_bias_amplification.pptx) - Yijun Bian
 * 23.11 - [Learning to look and search: Efficient visual exploration for embodied agents](https://adam.pardyl.com/files/thesis.pdf) - Adam Pardyl
-* 30.11 - Jan Piotrowski
-* 07.12 - Open slot — looking for a speaker
-* 14.12 - Open slot — looking for a speaker
-* 21.12 - Open slot — looking for a speaker
+* 01.12 - [AtomEx: Atomic Explanations of Vision Transformers with Integer Scorecards](2026/2026_12_01_atomex.pdf) - Jacek Tabor
+* 07.12 - Szymon Czajkowski
+* 14.12 - Marcin Jachmann
+* 21.12 - Surprise!
+* 04.01.2027 - Open slot — looking for a speaker
+* 11.01.2027 - Open slot — looking for a speaker
+* 18.01.2027 - Open slot — looking for a speaker
+* 25.01.2027 - Open slot — looking for a speaker
 
 ### Fall semester
 
