@@ -53,6 +53,10 @@ Join us at https://meet.drwhy.ai.
 * 11.01.2027 - Open slot — looking for a speaker
 * 18.01.2027 - Open slot — looking for a speaker
 * 25.01.2027 - Open slot — looking for a speaker
+* 01.02.2027 - Open slot — looking for a speaker
+* 08.02.2027 - Open slot — looking for a speaker
+* 15.02.2027 - Open slot — looking for a speaker
+* 22.02.2027 - Open slot — looking for a speaker
 
 ### Fall semester
 
