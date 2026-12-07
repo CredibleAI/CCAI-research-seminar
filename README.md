@@ -46,7 +46,7 @@ Join us at https://meet.drwhy.ai.
 * 16.11 - [Bias amplification](2026/2026_11_16_bias_amplification.pptx) - Yijun Bian
 * 23.11 - [Learning to look and search: Efficient visual exploration for embodied agents](https://adam.pardyl.com/files/thesis.pdf) - Adam Pardyl
 * 01.12 - [AtomEx: Atomic Explanations of Vision Transformers with Integer Scorecards](2026/2026_12_01_atomex.pdf) - Jacek Tabor
-* 07.12 - Szymon Czajkowski
+* 07.12 - [What Large Language Models Know and What People Think They Know](https://www.nature.com/articles/s42256-024-00976-7) (Steyvers et al., *Nature Machine Intelligence*, 2025) - Szymon Czajkowski ([slides](2026/2026_12_07_calibration_gap.odp))
 * 14.12 - Marcin Jachmann
 * 21.12 - Surprise!
 * 04.01.2027 - Open slot — looking for a speaker
