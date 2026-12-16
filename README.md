@@ -20,8 +20,8 @@ Join us at https://meet.drwhy.ai.
 * 07.12 - [What Large Language Models Know and What People Think They Know](https://www.nature.com/articles/s42256-024-00976-7) (Steyvers et al., *Nature Machine Intelligence*, 2025) - Szymon Czajkowski ([slides](2026/2026_12_07_calibration_gap.odp))
 * 14.12 - Marcin Jachmann
 * 21.12 - Surprise!
-* 04.01.2027 - Open slot — looking for a speaker
-* 11.01.2027 - Open slot — looking for a speaker
+* 04.01.2027 - Dominik Kurowski
+* 11.01.2027 - Alexandre Quemy
 * 18.01.2027 - Wojciech Kretowicz
 * 25.01.2027 - Piotr Biczyk
 * 01.02.2027 - Jan Piotrowski
