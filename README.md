@@ -18,7 +18,7 @@ Join us at https://meet.drwhy.ai.
 * 23.11 - [Learning to look and search: Efficient visual exploration for embodied agents](https://adam.pardyl.com/files/thesis.pdf) - Adam Pardyl
 * 01.12 - [AtomEx: Atomic Explanations of Vision Transformers with Integer Scorecards](2026/2026_12_01_atomex.pdf) - Jacek Tabor
 * 07.12 - [What Large Language Models Know and What People Think They Know](https://www.nature.com/articles/s42256-024-00976-7) (Steyvers et al., *Nature Machine Intelligence*, 2025) - Szymon Czajkowski ([slides](2026/2026_12_07_calibration_gap.odp))
-* 14.12 - Marcin Jachmann
+* 14.12 - [Dynamic Chunking for End-to-End Hierarchical Sequence Modeling](https://arxiv.org/abs/2507.07955) (ICLR 2026) - Marcin Jachmann ([slides](2026/2026_12_14_h_net.odp))
 * 21.12 - Surprise!
 * 04.01.2027 - Dominik Kurowski
 * 11.01.2027 - Alexandre Quemy
