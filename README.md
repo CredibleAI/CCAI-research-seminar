@@ -26,7 +26,7 @@ Join us at https://meet.drwhy.ai.
 * 25.01.2027 - Piotr Biczyk
 * 01.02.2027 - Jan Piotrowski
 * 08.02.2027 - Open slot — looking for a speaker
-* 15.02.2027 - Open slot — looking for a speaker
+* 15.02.2027 - Aleksandra Gwiazda
 * 22.02.2027 - Open slot — looking for a speaker
 
 
